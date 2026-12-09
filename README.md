@@ -1,6 +1,11 @@
 # Mohammed Faariz · keifrieren
 **.NET Full-Stack Developer · AI Engineering · Network Security**
 
+![Animated Frieren ASCII forest scene](./frieren-animated.svg)
+
+<details>
+<summary>View original monochrome ASCII art</summary>
+
 ```text
 iiirsssssXssrr5H5srrrirX;:;::;i::::::::,rX:i;;;;;i;;ri;ri;rrir:;rr;:;iiii::i;:i;,;;:::::
 rGMrrrrsrrrrr;;iA5XriiiX55sii;;i;::::::::::;i::;;;:,i;,;,;iii::ii;:;iii;::;::;;::i::;:,:
@@ -66,6 +71,8 @@ GMMhMs,:::,;::,.;MSHMHHhhhMMMhMMMM355MMMAs3GS#SGHHHHMHSS#9BB@@GGHhHG3MH####9GGAX
 :....   .   .. ,,.rAHHMMHhhG52525s;ii;::iii,, .;As..2i.  :3X. . ..    . .i,   . ..     .
 :,,........,,..,,:r3H23hSHMMGM522riirXrrri:;::; ;52rri,,;2r.,,X;:rX:::,:,,;,,.,:.:.....,
 ```
+
+</details>
 
 ## About me
 Computer Science and Engineering undergraduate at VIT-AP (2028), building software at the intersection of backend systems, applied AI and security. I enjoy understanding how systems work, maintaining them carefully, and making them more reliable.
